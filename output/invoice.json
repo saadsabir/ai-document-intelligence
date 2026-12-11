@@ -2,6 +2,8 @@
     "invoice_number": "INV-2026-001",
     "supplier": "Swiss Technology SA",
     "date": "2026-12-10",
+    "subtotal": "1160.00",
+    "vat": "90.50",
     "total": "1250.50",
     "currency": "CHF"
 }

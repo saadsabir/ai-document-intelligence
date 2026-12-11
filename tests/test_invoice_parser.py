@@ -14,7 +14,7 @@ def test_parse_invoice():
 
     assert result["invoice_number"] == "INV-2026-001"
     assert result["supplier"] == "Swiss Technology SA"
-    assert result["total"] == "1250.50"
+    assert result["total"] == 1250.50
     assert result["currency"] == "CHF"
 
 
